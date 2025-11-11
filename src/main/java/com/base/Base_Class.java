@@ -280,7 +280,7 @@ public abstract class Base_Class {
 	protected static String handleAlerts(String type) {
 		try {
 			Alert a = driver.switchTo().alert();
-			if(type.equalsIgnoreCase("accept")) {
+			if(type.equalsIgnoreCase("ok")) {
 				a.accept();
 				
 			}else if (type.equalsIgnoreCase("dismiss")) {

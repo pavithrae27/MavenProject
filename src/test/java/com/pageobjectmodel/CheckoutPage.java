@@ -23,12 +23,14 @@ public class CheckoutPage extends Base_Class implements CheckOutPageInterfaceEle
 		PageFactory.initElements(driver, this);
 	}
 	
-	public void loadCheckOutPage() {
-		implicitwait(5);
+	public void loadCheckOutPage() throws InterruptedException {
+		Thread.sleep(2000);
 		clickOnElement(cart);
+		Thread.sleep(2000);
 		explicitWait(ordername, 20);
 		dynamicScreenShot("cartpage");
 		clickOnElement(placeorder);
+		Thread.sleep(2000);
 		
 		
 		

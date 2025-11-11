@@ -6,7 +6,7 @@ public interface LoginPageInterfaceElements {
 	
 	String username_css = "input#loginusername";
 	
-	String password_xpath = "(//input[@type='pasword'])[2]";
+	String password_xpath = "(//input[@type='password'])[2]";
 	
 	String signin_xpath = "//button[text()='Log in']";
 	

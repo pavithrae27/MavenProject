@@ -27,7 +27,7 @@ public class LoginPage extends Base_Class implements LoginPageInterfaceElements{
 	private WebElement title;
 	
 	public LoginPage() {
-		PageFactory.initElements(driver, this);
+	PageFactory.initElements(driver, this);
 		
 	}
 	public void validLogin() throws InterruptedException {
@@ -39,7 +39,7 @@ public class LoginPage extends Base_Class implements LoginPageInterfaceElements{
 		
 		Thread.sleep(3000);
 		PageObjectManager.getPageObjectManager().getFileReader();
-		Thread.sleep(3000);
+		Thread.sleep(2000);
 		passInput(password, FileReaderManager.getDataProperty("password"));
         clickOnElement(sigin);
         Thread.sleep(2000);

@@ -3,6 +3,7 @@ package com.pageobjectmanager;
 import com.pageobjectmodel.CheckoutPage;
 import com.pageobjectmodel.LoginPage;
 import com.pageobjectmodel.PlaceOrderPage;
+import com.pageobjectmodel.SearchProductPage;
 import com.utility.FileReaderManager;
 
 public class PageObjectManager {
@@ -13,6 +14,7 @@ public class PageObjectManager {
 	private static PageObjectManager pageObjectManager;
 	private static CheckoutPage checkoutPage;
 	private static PlaceOrderPage placeOrderPage;
+	private static SearchProductPage searchProduct;
 	
 	public LoginPage getLoginPage() {
 		if (loginPage == null) {
@@ -47,6 +49,13 @@ public class PageObjectManager {
 			placeOrderPage = new PlaceOrderPage();
 	}
 		return placeOrderPage;
+	}
+	
+	public static SearchProductPage getSearchProduct() {
+		if (searchProduct == null) {
+			searchProduct = new SearchProductPage();
+		}
+		return searchProduct;
 	}
 	
 	}
